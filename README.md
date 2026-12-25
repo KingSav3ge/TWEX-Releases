@@ -13,7 +13,7 @@ This page holds only the downloads. TWEX's source isn't here.
 2. Download `TWEX-3.0.0-Setup.exe` and run it. It needs no Python and no administrator rights. It's about 1.2 GB, because the map data of the whole world is inside.
 3. TWEX is now in the Start menu. Open it, choose your game, and pick your mod folder, the one with `data` inside it.
 
-If you'd rather not install anything, download `TWEX-3.0.0-Portable.zip`, unzip it anywhere and double-click `TWEX.exe`.
+You need only one of the two downloads, not both. If you'd rather not install anything, download `TWEX-3.0.0-Portable.zip` instead, unzip it anywhere and double-click `TWEX.exe`.
 
 **Windows may warn you first.** TWEX isn't signed, so SmartScreen may stop it: choose **More info**, then **Run anyway**.
 
