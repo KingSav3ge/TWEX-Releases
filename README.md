@@ -3,23 +3,23 @@
 **Total War Extended: Engine & Mod Building Tool** (TWEX) is a free Windows tool for making and fixing mods for
 *Medieval II: Total War*, *Rome: Total War* and *Total War: Rome Remastered*, and for the **M2EX** and **REX** engine upgrades.
 
-The current version is **2.6.0**.
+The current version is **3.0.0**.
 
 This page holds only the downloads. TWEX's source isn't here.
 
 ## Install
 
 1. Open the [latest release](https://github.com/KingSav3ge/TWEX-Releases/releases/latest).
-2. Download `TWEX-2.6.0-Setup.exe` and run it. It needs no Python and no administrator rights.
+2. Download `TWEX-3.0.0-Setup.exe` and run it. It needs no Python and no administrator rights. It's about 1.2 GB, because the map data of the whole world is inside.
 3. TWEX is now in the Start menu. Open it, choose your game, and pick your mod folder, the one with `data` inside it.
 
-If you'd rather not install anything, download `TWEX-2.6.0-Portable.zip`, unzip it anywhere and double-click `TWEX.exe`.
+If you'd rather not install anything, download `TWEX-3.0.0-Portable.zip`, unzip it anywhere and double-click `TWEX.exe`.
 
 **Windows may warn you first.** TWEX isn't signed, so SmartScreen may stop it: choose **More info**, then **Run anyway**.
 
 **To check your download**, open PowerShell in its folder and compare the result with the line in `SHA256SUMS.txt`:
 
-    Get-FileHash .\TWEX-2.6.0-Setup.exe
+    Get-FileHash .\TWEX-3.0.0-Setup.exe
 
 To remove TWEX, uninstall it from Windows' settings. Your mods and TWEX's settings stay.
 

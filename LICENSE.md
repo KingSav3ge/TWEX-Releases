@@ -1,7 +1,7 @@
 # TWEX Licence, version 1.1
 
 **Total War Extended: Engine & Mod Building Tool (TWEX)**
-Copyright (c) 2026 KingSav3ge / Ian Cameron of T!DEMarch Studios, and the authors named in NOTICE.md, each for their own parts.
+Copyright (c) 2026 the TWEX Team (KingSav3ge / Ian Cameron of T!DEMarch Studios and the others who make parts of it) and the authors named in NOTICE.md, each for their own parts.
 "The TWEX owner" below means KingSav3ge / Ian Cameron, or whoever he names in writing to take over TWEX from him.
 
 ## In short
