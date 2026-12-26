@@ -1,6 +1,6 @@
 # TWEX downloads
 
-**Total War Extended: Engine & Mod Building Tool** (TWEX) is a free Windows tool for making and fixing mods for
+**Total War Extended: Engine & Mod Building Tool** (TWEX) is a free tool for Windows and Linux for making and fixing mods for
 *Medieval II: Total War*, *Rome: Total War* and *Total War: Rome Remastered*, and for the **M2EX** and **REX** engine upgrades.
 
 The current version is **3.0.0**.
@@ -22,6 +22,21 @@ You need only one of the two downloads, not both. If you'd rather not install an
     Get-FileHash .\TWEX-3.0.0-Setup.exe
 
 To remove TWEX, uninstall it from Windows' settings. Your mods and TWEX's settings stay.
+
+## On Linux
+
+Download one of these from the [latest release](https://github.com/KingSav3ge/TWEX-Releases/releases/latest). Each is about 1.3 GB and needs no Python and no root.
+
+- **Setup:** run `sh TWEX-3.0.0-Linux-Setup.run`. TWEX goes in `~/.local/share/TWEX` and in your menu, and `uninstall-twex` in that folder takes it out again.
+- **Portable:** unpack `TWEX-3.0.0-Linux-Portable.tar.gz` anywhere and run `./TWEX` in its folder.
+
+You need a 64-bit Linux with glibc 2.35 or newer, such as Ubuntu 22.04, Debian 12, Fedora 36 or Linux Mint 21, or anything newer. Setup tells you if yours is older.
+
+The games, IWTE, the map program and Med2 Save Parser are Windows programs, so TWEX starts them through Wine or Steam's Proton. In Steam, set the game to use Proton so that it installs the Windows game. `twex-cli linux` shows which one TWEX found. Installing, opening, the command line and the MCP server have been tried on Linux, but no game, map program or save parser has been run under Wine or Proton yet.
+
+**To check your download**, run this in its folder and compare the result with the line in `SHA256SUMS.txt`:
+
+    sha256sum TWEX-3.0.0-Linux-Setup.run
 
 ## Before you use it on a mod
 
