@@ -28,10 +28,10 @@ To remove TWEX, uninstall it from Windows' settings. Your mods and TWEX's settin
 
 ## On Linux
 
-The Linux Setup of 4.0.0 follows after the Windows one. Until then, take the one of [version 3.0.0](https://github.com/KingSav3ge/TWEX-Releases/releases/tag/v3.0.0).
+Download `TWEX-4.0.0-Linux-Setup.run` from the [latest release](https://github.com/KingSav3ge/TWEX-Releases/releases/latest).
 It's about 1.3 GB and needs no Python and no root.
 
-Run `sh TWEX-3.0.0-Linux-Setup.run`. TWEX goes in `~/.local/share/TWEX` and in your menu, and `uninstall-twex` in that folder takes it out again.
+Run `sh TWEX-4.0.0-Linux-Setup.run`. TWEX goes in `~/.local/share/TWEX` and in your menu, and `uninstall-twex` in that folder takes it out again.
 
 You need a 64-bit Linux with glibc 2.35 or newer, such as Ubuntu 22.04, Debian 12, Fedora 36 or Linux Mint 21, or anything newer. Setup tells you if yours is older.
 
@@ -39,7 +39,7 @@ The games, IWTE, the map program and Med2 Save Parser are Windows programs, so T
 
 **To check your download**, run this in its folder and compare the result with the line in `SHA256SUMS.txt`:
 
-    sha256sum TWEX-3.0.0-Linux-Setup.run
+    sha256sum TWEX-4.0.0-Linux-Setup.run
 
 ## Before you use it on a mod
 
